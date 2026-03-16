@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sign up</title>
+        <link rel="stylesheet" href="css/main.css" >
+    </head>
+    <body>
+        <div class="container" >
+            <h1>Sign Up</h1>
+            <form action="HelloServlet" method="post">
+            <table>  
+                <tr>
+                    <td>Employee Name:</td>
+                    <td> <input type="text" placeholder="enter your name" name="ename"> </td>
+                </tr>
+                <tr>
+                    <td>Enter Role:</td>
+                    <td> <input type="text" placeholder="enter your role" name="erole" > </td>
+                </tr>
+                <tr>
+                    <td>Create Username</td>
+                    <td> <input type="text" placeholder="enter your username" name="eusername" > </td>
+                </tr>
+                <tr>
+                    <td>Create Password</td>
+                    <td> <input type="password" placeholder="must contain capital, numbers" name="epassword"> </td>
+                </tr>
+            </table>
+            <center>
+                <input type="submit" value="Submit">
+                <input type="reset">
+            </center>
+            <center>
+                <table>
+                    <tr>
+                        <td>Already have an account?</td>
+                        <td> <a href="login.html" >Log in</a> </td>
+                    </tr>
+                </table>
+            </center>
+               </form>
+            
+        </div>
+    </body>
+</html>

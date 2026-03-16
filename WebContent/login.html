@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log in</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Log In</h1>
+<form action="LoginServlet" method="POST">
+    <table>
+        <tr>
+            <td>Username:</td>
+            <td><input type="text" placeholder="enter username" name="user"></td>
+        </tr>
+        <tr>
+            <td>Password:</td>
+            <td><input type="password" placeholder="enter password" name="pass"></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <input type="submit" >
+                <input type="reset">
+            </td>
+        </tr>
+    </table>
+    <table>
+        <tr>
+            <td>Don't you have account?</td>
+            <td> <a href="signup.html">Register</a></td>
+            
+        </tr>
+    </table>
+    </form>
+</div>
+
+</body>
+</html>

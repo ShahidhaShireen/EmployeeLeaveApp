@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leave Request form</title>
+ <link rel="stylesheet" href="css/main.css" >
+    </head>
+    <body>
+        <div class="container" >
+            <h1>Leave Request Form</h1>
+            <form action="LeaveRequestServlet" method="post">
+            <table>
+                <tr>
+                    <td>Select Leave Type:</td>
+                    <td> <select name="leave_type" required>
+                        <option value="">Select Type</option>
+                        <option value="Sick">Sick</option>
+                        <option value="Personal">Personal</option>
+                         <option value="Casual">Casual</option>
+                         <option value="Annual">Annual</option>
+                        <option value="Unpaid">Unpaid</option>
+                        <option value="WFH">Work from Home</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td>Start Date:</td>
+                    <td> <input type="Date"  name="start_date" required > </td>
+                </tr>
+                <tr>
+                    <td>End Date</td>
+                    <td> <input type="Date"  name="end_date" required > </td>
+                </tr>
+                <tr>
+                    <td>Enter Reason:</td>
+                    <td> <textarea placeholder="Enter reason for leave" name="reason" required></textarea> </td>
+                </tr>
+            </table>
+            <center>
+                <input type="submit" value="Submit">
+                <input type="reset">
+            </center>
+             <table>
+        <tr>
+            <td>Check Leave Request Status</td>
+            <td> <a href="EmployeeCheckStatus.html">Check Status</a></td>
+            
+        </tr>
+         <tr>
+            <td>Attendance</td>
+            <td> <a href="Attendance.html">Check Attendance</a></td>
+            
+        </tr>
+    </table>
+               </form>
+            
+        </div>
+    </body>
+</html>
